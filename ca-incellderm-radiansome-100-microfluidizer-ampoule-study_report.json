@@ -867,5 +867,9 @@
       ],
       "conclusion": "Cette étude confirme que l'Ampoule Radiansome 100 Microfluidizer d'INCELLDERM possède un fort potentiel sur le marché canadien, porté par une perception élevée de l'efficacité de ses actifs centraux et de sa technologie d'administration brevetée. Alors que les affirmations de calme sensoriel et d'éclat résonnent puissamment (respectivement 91 % et 85 % Top-2-Box), la formulation actuelle lutte avec l'adéquation de la texture dans les climats secs et froids, obtenant un score critique bas (10,5 %). La confiance des consommateurs est élevée, mais entravée par des barrières logistiques telles que la disponibilité physique limitée et les frais d'expédition, résultant en un NPS négatif (-14,5). Les recommandations stratégiques incluent le développement d'une variante de texture spécifique à l'hiver, l'amélioration du contenu éducatif autour de la microfluidisation pour clarifier la valeur, et l'expansion des canaux de distribution locaux. Prioriser les consultations personnalisées plutôt que les promotions axées sur les remises accélérera davantage les conversions de démarrage vers le rituel complet, assurant une fidélité à long terme parmi les professionnels B2B et les consommateurs C-End exigeants."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
